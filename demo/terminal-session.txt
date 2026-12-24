@@ -1,0 +1,39 @@
+Script started on 2026-12-22 17:54:54+00:00 [COMMAND="echo '$ ls sample-inbox'; ls sample-inbox; echo; echo '$ python3 skill/scripts/clawdigest.py --inbox sample-inbox --out output/morning-digest.md --floor 70'; python3 skill/scripts/clawdigest.py --inbox sample-inbox --out output/morning-digest.md --floor 70; echo; echo '$ head -20 output/morning-digest.md'; head -20 output/morning-digest.md" <not executed on terminal>]
+$ ls sample-inbox
+01-harborpoint-northbeam.eml  06-pinnacle-blueorbit.eml
+02-summitstaff-northbeam.eml  07-summitstaff-kube.eml
+03-northpeak-cascade.eml      08-northpeak-northbeam.eml
+04-blueridge-meridian.eml     09-blueridge-support.eml
+05-harborpoint-qa.eml	      10-pinnacle-sre.eml
+
+$ python3 skill/scripts/clawdigest.py --inbox sample-inbox --out output/morning-digest.md --floor 70
+ClawDigest: scanned 10 leads
+  reply today : 5
+  below floor : 2
+  duplicates  : 2
+  off-track   : 1
+Digest written to output/morning-digest.md
+
+$ head -20 output/morning-digest.md
+# ☀️ ClawDigest — Morning Job-Search Digest — Tuesday, December 22, 2026
+
+Scanned **10** inbox items · **10 new** since last run · W2 floor **$70/hr**
+
+## ✅ Reply today (5)
+
+- **Senior Cloud Engineer** — Cascade Health Systems 🆕
+  - Via Elena Vasquez (NorthPeak Recruiting) · Remote (US) · $92.00/hr equiv. ($92/hr W2)
+- **DevOps Engineer** — Northbeam Financial 🆕
+  - Via Marcus Bell (HarborPoint Talent) · New York, NY (Hybrid) · $85.00/hr equiv. ($85/hr W2)
+- **Platform Engineer** — BlueOrbit Retail 🆕
+  - Via Sarah Lindqvist (Pinnacle Search Group) · Chicago, IL (Remote-first) · $79.33/hr equiv. ($165,000 per year plus bonus)
+- **Senior Site Reliability Engineer** — BlueOrbit Retail 🆕
+  - Via Sarah Lindqvist (Pinnacle Search Group) · Remote (US) · $74.00/hr equiv. ($74/hr W2)
+- **Kubernetes Platform Engineer** — Cascade Health Systems 🆕
+  - Via Dana Whitfield (Summit Staffing Partners) · Remote (US) · rate not stated — ask
+  - No rate in the pitch — reply and ask for the rate first.
+
+## 💰 Below floor — hold (2)
+
+
+Script done on 2026-12-22 17:54:54+00:00 [COMMAND_EXIT_CODE="0"]
