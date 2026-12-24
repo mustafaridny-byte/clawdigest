@@ -1,0 +1,12 @@
+# Generated digest + seen-leads state
+output/
+
+# Demo render intermediates (the GIF/MP4 are committed)
+demo/frames/
+
+# Python
+__pycache__/
+*.pyc
+
+# Real inbox data must never be committed — only the fictional sample inbox
+inbox/
